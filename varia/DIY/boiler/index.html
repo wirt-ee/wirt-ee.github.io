@@ -2938,15 +2938,16 @@
 <p>Controller hardware consists of an ADC for thermocoupler temperature sensing, a solid-state 220V relay for the fan and a servo driver for the door intake adjustment.
 <img alt="controller" src="https://lh3.googleusercontent.com/d/13y1NvRPw-mHmRpfzR6mzqnVR5CIFKA-m" /></p>
 <h2 id="wood-gas-boiler-atmos-dc32s-upgrade-in-2025">Wood gas boiler (<a href="procedure/">Atmos DC32S</a>) upgrade in 2025</h2>
-<p>Then, after years of service, the old boiler efficiency levels were no longer satisfactory by my standards. The new system had semi-mechanical automation capabilities, like switching the fan off when it is out of fuel. So I had to revive old hardware in a new launchbox.<br />
+<p>Then, after years of service, the old boiler's efficiency was no longer satisfactory by my standards. The new system had semi-mechanical automation capabilities, like switching the fan with substantial hysteresis. Since I wanted tighter control, I decided to revive old hardware in a new launchbox.
 <img alt="atmos_setup" src="https://lh3.googleusercontent.com/d/12mcIet4nDiw1vfstWEyf4kvMPjcg_WLa" />  </p>
 <p>Since the boiler is relatively airtight, I only needed a fan on/off switching capability based on chimney temperature.<br />
 <img alt="atmos_temperature" src="https://lh3.googleusercontent.com/d/1jYkU-sIrzz3BWurmfu4RLuY_O1beHGWi" /></p>
+<p>Since the official boiler operating procedure frequently caused smoke to escape from the upper chamber, I cooked my own <a href="procedure/">ad hoc recipe</a>. </p>
 <h3 id="llm-made-code-extremely-cheap">LLM made code extremely <a href="https://boiler.wirt.ee">"cheap"</a></h3>
 <p>As soon as an opportunity arises, I fed the boiler with tokens instead of wood. Turns out that real-world physics is way harder to chew for a bot. It takes weeks to sort out random edge cases. If the boiler is running, temperature control is not optional. I had to perform several emergency code rollbacks to restore battle-hardened handwritten code.
 <img alt="atmos_temperature" src="https://lh3.googleusercontent.com/d/1J8jY6KxhdETYv2y1_VSFFQe3QLEr7f8y" />  </p>
 <h3 id="code-perfomance-comparison">Code perfomance comparison</h3>
-<p>I decided to keep machine-generated code despite similar performance. It has some benefits: better noise suppression, reasonable logging and wider test coverage. However, the code is 4x longer, unreadable and full of well-hidden edge cases. Let's call it a success!<br />
+<p>I decided to keep machine-generated code despite similar performance. It has some benefits: better noise suppression, reasonable logging and wider test coverage. However, the code is 4x longer, unreadable and full of well-hidden edge cases. Let's call it a modern day success!<br />
 <img alt="human_vs_llm" src="https://lh3.googleusercontent.com/d/1FzqOPb3IaBdr0IW51jEzfiY_Kb0bsBW-" /></p>
 <hr />
 <p><em>If you attempt any of this, it is at your own <a href="../disclaimer/">risk</a>.</em></p>
