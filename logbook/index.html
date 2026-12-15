@@ -2821,35 +2821,37 @@
 <h1 id="logbook">Logbook</h1>
 <p>Reconstructed from production work. Sanitized. The next person to hit the same wall should not be left with one usable reference on the internet.</p>
 <p>The OpenStack upgrades are one story: one environment, upgraded in place since 2016, ten of the runs documented (2021 to 2026). <a href="openstack-trail/">The trail, with the recurring-bug index</a>.</p>
-<p><strong>2026-12-15</strong> — <a href="deepseek-v41-tp4-sm120/">DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell</a><br />
-- <strong>2026-11-02</strong> — <a href="ml4-tp8-pcie/">Mistral Large 4 NVFP4 on 8× RTX PRO 6000, TP=8</a>: the 792 MiB MoE-workspace OOM and its fix, plus a 300 s <a href="https://github.com/ai-dynamo/aiperf">aiperf</a> concurrency sweep (c1–c64), 409.6 tok/s peak at c32
-- <strong>2026-08-31</strong> — <a href="ceph-reef-to-squid/">Ceph Reef to Squid</a>
-- <strong>2026-08-29</strong> — <a href="vllm-serving/">vLLM serving</a>: on-prem LLMs on GPUs, the production shape
-- <strong>2026-07-17</strong> — <a href="litellm-proxy/">LiteLLM proxy</a>: keys, routing, and the nginx config that keeps SSE alive
-- <strong>2026-08-11</strong> — <a href="vyos-three-years/">VyOS burn-in period</a>: 1.2.9 to 2026.02, one HA pair, never rebuilt
-- <strong>2026-04-15</strong> — <a href="caracal-to-dalmatian/">OpenStack Caracal to Dalmatian</a>: in place, then Ubuntu 24.04 underneath, with the RabbitMQ stream-fanout saga and an OVN split-brain revive
-- <strong>2026-03-25</strong> — <a href="cumulus-nvue-mlag/">Cumulus, NVUE, MLAG</a>: the seven bites of the 5.6→5.10 trail
-- <strong>2025-08-21</strong> — <a href="bobcat-to-caracal/">OpenStack Bobcat to Caracal</a>: quorum queues deferred, the stream-fanout aftermath
-- <strong>2025-07-31</strong> — <a href="antelope-to-bobcat/">OpenStack Antelope to Bobcat</a>: first of three upgrades in twelve months
-- <strong>2025-05-06</strong> — <a href="vyos-container-snat/">VyOS containers that SNAT</a>: policy routing marks meet netavark
-- <strong>2025-02-07</strong> — <a href="lxb-to-ovn/">OpenStack LXB to OVN</a>
-- <strong>2024-10-10</strong> — <a href="zed-to-antelope/">OpenStack Zed to Antelope</a>: public routing dropped, inventory that would not generate, <code>_member_</code> deprecated
-- <strong>2023-12-05</strong> — <a href="yoga-to-zed/">OpenStack Yoga to Zed</a>: the oldest note in the trail, where the habits were born
-- <strong>2023-11-22</strong> — <a href="onyx-mlag/">Onyx MLAG</a>: lacp-individual: PXE on one end, a bond on the other
-- <strong>2023-07-08</strong> — <a href="connectx-100g-optics/">VyOS 100G AIOM: Power budget exceeded</a>
-- <strong>2023-06-05</strong> — <a href="xena-to-yoga/">OpenStack Xena to Yoga</a>: RabbitMQ refuses to boot, the erlang dance begins
-- <strong>2022-07-19</strong> — <a href="wallaby-to-xena/">OpenStack Wallaby to Xena</a>: a stray tmp dir poses as a database, cinder's ghost services
-- <strong>2022-06-16</strong> — <a href="victoria-to-wallaby/">OpenStack Victoria to Wallaby</a>: keystone's non-existent dev versions
-- <strong>2021-08-27</strong> — <a href="fortigate-vxlan/">FortiGate, VXLAN to OpenStack</a>: the edge pair before the VyOS era, and its cookie-fallback API
-- <strong>2023-04-04</strong> — <a href="ceph-incidents/">Ceph: what broke and got fixed</a>: five years, every repair with a receipt: the noout trap, stalling monitors, scrub errors, the switch loop that fired first
-- <strong>2022-05-07</strong> — <a href="ceph-nautilus-to-pacific/">Ceph: nautilus to pacific</a>: two hops, both workarounds labelled "BUG: not using cephadm"
-- <strong>2020-10-08</strong> — <a href="ceph-ec-data-loss/">Ceph EC pool: the unrecoverable PG</a>: shards that disagree on version, the countdown to <code>mark_unfound_lost</code>, and the salvage that followed
-- <strong>2019-12-01</strong> — <a href="ceph-mimic-to-nautilus/">Ceph: mimic to nautilus</a>: the firefly standoff, hammer clients hunted through monitor sessions, kernels identified by trial and error
-- <strong>2019-02-18</strong> — <a href="ceph-luminous-to-mimic/">Ceph: luminous to mimic</a>: the upgrade that took cephfs down for fifty-six seconds, and the rank that had to be failed by hand
-- <strong>2017-10-05</strong> — <a href="ceph-jewel-to-luminous/">Ceph: jewel to luminous</a>: mons first, the libvirt/libnl trap, and the kernel ladder to EC-pool RBD
-- <strong>2016-03-23</strong> — <a href="openstack-birth/">OpenStack: the birth</a>: devstack in one VM, Liberty by hand, Mirantis Fuel, and the OSA cloud booted inside its predecessor
-- <strong>2011-05-20</strong> — <a href="netapp-dr-test/">NetApp DR test: LUN clones over FCP</a>: prove the database recovers, then erase every trace
-- <strong>2021-07-07</strong> — <a href="ussuri-to-victoria/">OpenStack Ussuri to Victoria</a>: the first note, and the birthplace of most rituals</p>
+<ul>
+<li><strong>2026-12-15</strong> — <a href="deepseek-v41-tp4-sm120/">DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell</a></li>
+<li><strong>2026-11-02</strong> — <a href="ml4-tp8-pcie/">Mistral Large 4 NVFP4 on 8× RTX PRO 6000, TP=8</a>: the 792 MiB MoE-workspace OOM and its fix, plus a 300 s <a href="https://github.com/ai-dynamo/aiperf">aiperf</a> concurrency sweep (c1–c64), 409.6 tok/s peak at c32</li>
+<li><strong>2026-08-31</strong> — <a href="ceph-reef-to-squid/">Ceph Reef to Squid</a></li>
+<li><strong>2026-08-29</strong> — <a href="vllm-serving/">vLLM serving</a>: on-prem LLMs on GPUs, the production shape</li>
+<li><strong>2026-07-17</strong> — <a href="litellm-proxy/">LiteLLM proxy</a>: keys, routing, and the nginx config that keeps SSE alive</li>
+<li><strong>2026-08-11</strong> — <a href="vyos-three-years/">VyOS burn-in period</a>: 1.2.9 to 2026.02, one HA pair, never rebuilt</li>
+<li><strong>2026-04-15</strong> — <a href="caracal-to-dalmatian/">OpenStack Caracal to Dalmatian</a>: in place, then Ubuntu 24.04 underneath, with the RabbitMQ stream-fanout saga and an OVN split-brain revive</li>
+<li><strong>2026-03-25</strong> — <a href="cumulus-nvue-mlag/">Cumulus, NVUE, MLAG</a>: the seven bites of the 5.6→5.10 trail</li>
+<li><strong>2025-08-21</strong> — <a href="bobcat-to-caracal/">OpenStack Bobcat to Caracal</a>: quorum queues deferred, the stream-fanout aftermath</li>
+<li><strong>2025-07-31</strong> — <a href="antelope-to-bobcat/">OpenStack Antelope to Bobcat</a>: first of three upgrades in twelve months</li>
+<li><strong>2025-05-06</strong> — <a href="vyos-container-snat/">VyOS containers that SNAT</a>: policy routing marks meet netavark</li>
+<li><strong>2025-02-07</strong> — <a href="lxb-to-ovn/">OpenStack LXB to OVN</a></li>
+<li><strong>2024-10-10</strong> — <a href="zed-to-antelope/">OpenStack Zed to Antelope</a>: public routing dropped, inventory that would not generate, <code>_member_</code> deprecated</li>
+<li><strong>2023-12-05</strong> — <a href="yoga-to-zed/">OpenStack Yoga to Zed</a>: the oldest note in the trail, where the habits were born</li>
+<li><strong>2023-11-22</strong> — <a href="onyx-mlag/">Onyx MLAG</a>: lacp-individual: PXE on one end, a bond on the other</li>
+<li><strong>2023-07-08</strong> — <a href="connectx-100g-optics/">VyOS 100G AIOM: Power budget exceeded</a></li>
+<li><strong>2023-06-05</strong> — <a href="xena-to-yoga/">OpenStack Xena to Yoga</a>: RabbitMQ refuses to boot, the erlang dance begins</li>
+<li><strong>2022-07-19</strong> — <a href="wallaby-to-xena/">OpenStack Wallaby to Xena</a>: a stray tmp dir poses as a database, cinder's ghost services</li>
+<li><strong>2022-06-16</strong> — <a href="victoria-to-wallaby/">OpenStack Victoria to Wallaby</a>: keystone's non-existent dev versions</li>
+<li><strong>2021-08-27</strong> — <a href="fortigate-vxlan/">FortiGate, VXLAN to OpenStack</a>: the edge pair before the VyOS era, and its cookie-fallback API</li>
+<li><strong>2023-04-04</strong> — <a href="ceph-incidents/">Ceph: what broke and got fixed</a>: five years, every repair with a receipt: the noout trap, stalling monitors, scrub errors, the switch loop that fired first</li>
+<li><strong>2022-05-07</strong> — <a href="ceph-nautilus-to-pacific/">Ceph: nautilus to pacific</a>: two hops, both workarounds labelled "BUG: not using cephadm"</li>
+<li><strong>2020-10-08</strong> — <a href="ceph-ec-data-loss/">Ceph EC pool: the unrecoverable PG</a>: shards that disagree on version, the countdown to <code>mark_unfound_lost</code>, and the salvage that followed</li>
+<li><strong>2019-12-01</strong> — <a href="ceph-mimic-to-nautilus/">Ceph: mimic to nautilus</a>: the firefly standoff, hammer clients hunted through monitor sessions, kernels identified by trial and error</li>
+<li><strong>2019-02-18</strong> — <a href="ceph-luminous-to-mimic/">Ceph: luminous to mimic</a>: the upgrade that took cephfs down for fifty-six seconds, and the rank that had to be failed by hand</li>
+<li><strong>2017-10-05</strong> — <a href="ceph-jewel-to-luminous/">Ceph: jewel to luminous</a>: mons first, the libvirt/libnl trap, and the kernel ladder to EC-pool RBD</li>
+<li><strong>2016-03-23</strong> — <a href="openstack-birth/">OpenStack: the birth</a>: devstack in one VM, Liberty by hand, Mirantis Fuel, and the OSA cloud booted inside its predecessor</li>
+<li><strong>2011-05-20</strong> — <a href="netapp-dr-test/">NetApp DR test: LUN clones over FCP</a>: prove the database recovers, then erase every trace</li>
+<li><strong>2021-07-07</strong> — <a href="ussuri-to-victoria/">OpenStack Ussuri to Victoria</a>: the first note, and the birthplace of most rituals</li>
+</ul>
 <p>Entries are dated and honest. Your mileage will vary. The undated write-ups (mechanisms and opinions) live in <a href="../reports/">Evergreen</a>. If an entry saved your night and you would rather not do the next one yourself: <a href="mailto:info@wirt.ee">info@wirt.ee</a>. I do this for a living.</p>
 
 
