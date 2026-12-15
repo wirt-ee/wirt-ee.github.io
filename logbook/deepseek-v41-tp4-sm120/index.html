@@ -15,6 +15,10 @@
         <link rel="canonical" href="https://wirt.ee/logbook/deepseek-v41-tp4-sm120/">
       
       
+        <link rel="prev" href="../vllm-serving/">
+      
+      
+        <link rel="next" href="../ml4-tp8-pcie/">
       
       
         
@@ -27,7 +31,7 @@
   
     
       
-        <title>DeepSeek-V4.1-Flash on 4× RTX PRO 6000, TP=4: six SM120 startup walls - Wirt OÜ</title>
+        <title>DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell - Wirt OÜ</title>
       
     
   
@@ -66,7 +70,7 @@
   
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Wirt OÜ">
-  <meta property="og:title" content="DeepSeek-V4.1-Flash on 4× RTX PRO 6000, TP=4: six SM120 startup walls">
+  <meta property="og:title" content="DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell">
   <meta property="og:description" content="DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell (SM120), tensor-parallel 4 over PCIe: six startup walls — the missing FlashInfer SM120 sparse-MLA kernels, three datacenter-Blackwell-only indexer flags, a TP2 OOM, a failed autotune, and zero KV blocks — each with the log line that proved it, plus a latency bench through the LiteLLM proxy.">
   
     <meta property="og:url" content="https://wirt.ee/logbook/deepseek-v41-tp4-sm120/">
@@ -74,7 +78,7 @@
   <meta property="og:image" content="https://wirt.ee/assets/og-card.png">
   <meta property="og:locale" content="en">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DeepSeek-V4.1-Flash on 4× RTX PRO 6000, TP=4: six SM120 startup walls">
+  <meta name="twitter:title" content="DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell">
   <meta name="twitter:description" content="DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell (SM120), tensor-parallel 4 over PCIe: six startup walls — the missing FlashInfer SM120 sparse-MLA kernels, three datacenter-Blackwell-only indexer flags, a TP2 OOM, a failed autotune, and zero KV blocks — each with the log line that proved it, plus a latency bench through the LiteLLM proxy.">
   <meta name="twitter:image" content="https://wirt.ee/assets/og-card.png">
 
@@ -132,7 +136,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              DeepSeek-V4.1-Flash on 4× RTX PRO 6000, TP=4: six SM120 startup walls
+              DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell
             
           </span>
         </div>
@@ -1380,6 +1384,8 @@
       
   
   
+    
+  
   
   
     
@@ -1433,11 +1439,11 @@
     
     
     
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
         
           
           <div class="md-nav__link md-nav__container">
@@ -1465,7 +1471,7 @@
             
           </div>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -1908,10 +1914,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../../deepseek-v41-tp4-sm120/index.md" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -1927,6 +1960,114 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#hardware-and-deployment-as-logged" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hardware and deployment, as logged
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-six-walls-in-the-order-they-appeared" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The six walls, in the order they appeared
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-stable-unit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The stable unit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#memory-budget-at-steady-state-per-rank-of-9503-gib" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Memory budget at steady state (per rank, of 95.03 GiB)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#measured" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Measured
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-the-numbers-say" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What the numbers say
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reproduce-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reproduce / check
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-items" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open items
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
