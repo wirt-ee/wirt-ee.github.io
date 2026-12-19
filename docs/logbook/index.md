@@ -8,6 +8,9 @@ Reconstructed from production work. Sanitized. The next person to hit the same w
 
 The OpenStack upgrades are one story: one environment, upgraded in place since 2016, ten of the runs documented (2021 to 2026). [The trail, with the recurring-bug index](openstack-trail/index.md).
 
+
+- **2026-12-15** — [DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell](deepseek-v41-tp4-sm120/index.md)
+- **2026-11-02** — [Mistral Large 4 NVFP4 on 8× RTX PRO 6000, TP=8](ml4-tp8-pcie/index.md): the 792 MiB MoE-workspace OOM and its fix, plus a 300 s [aiperf](https://github.com/ai-dynamo/aiperf) concurrency sweep (c1–c64), 409.6 tok/s peak at c32
 - **2026-08-31** — [Ceph Reef to Squid](ceph-reef-to-squid/index.md)
 - **2026-08-29** — [vLLM serving](vllm-serving/index.md): on-prem LLMs on GPUs, the production shape
 - **2026-07-17** — [LiteLLM proxy](litellm-proxy/index.md): keys, routing, and the nginx config that keeps SSE alive

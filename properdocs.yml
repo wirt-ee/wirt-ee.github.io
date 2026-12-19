@@ -96,6 +96,8 @@ nav:
         - OpenStack Bobcat to Caracal: logbook/bobcat-to-caracal/index.md
         - OpenStack Caracal to Dalmatian: logbook/caracal-to-dalmatian/index.md
       - vLLM serving: logbook/vllm-serving/index.md
+      - DeepSeek-V4.1-Flash on 4x RTX PRO 6000 Blackwell: logbook/deepseek-v41-tp4-sm120/index.md
+      - Mistral Large 4 NVFP4 on 8x Pro 6000, TP=8: logbook/ml4-tp8-pcie/index.md
       - LiteLLM proxy: logbook/litellm-proxy/index.md
       - VyOS burn-in period: logbook/vyos-three-years/index.md
       - VyOS containers that SNAT: logbook/vyos-container-snat/index.md
