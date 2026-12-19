@@ -61,14 +61,33 @@ Counters confirm who did it:
 
 ## Workarounds
 
-- Put container networks in their own VRF, so their traffic never crosses the policy-routing marks:
+- Option A: use macvlan to avoid triggering the bug
+
+        ### Create interfaces for containers network
+        set interfaces virtual-ethernet veth0 peer-name 'veth1'
+        set interfaces virtual-ethernet veth1 peer-name 'veth0'
+        set interfaces virtual-ethernet veth1 address '10.1.1.1/24'
+        set interfaces bridge br0 member interface veth0
+
+        ### Create container network
+        set container network cnw prefix 10.1.1.0/24
+        set container network cnw gateway 10.1.1.1
+        set container network cnw type macvlan parent 'br0'
+        set container network cnw type macvlan mode 'private'
+
+        ### Create container
+        set container name xx host-name 'xx'
+        set container name xx network cnw address '10.1.1.10'
+        set container name xx image 'debian:latest'
+
+- Option B: put container networks in their own VRF, so their traffic never crosses the policy-routing marks:
 
         set vrf name container-vrf description "container networks"
         set vrf name container-vrf table 100
         set container network ctr prefix '10.0.100.0/24'
         set container network ctr vrf container-vrf
 
-- Or delete the container and reboot — the masquerade rule does not survive.
+- Option C: delete the container and reboot — the masquerade rule does not survive.
 
 ## Why it matters
 
