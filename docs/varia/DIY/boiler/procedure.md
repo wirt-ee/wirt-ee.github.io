@@ -6,7 +6,7 @@ description: "Wood boiler operating procedure"
 # Wood boiler operating procedure  
 
 ## Open both chamber doors.
-![boiler](https://lh3.googleusercontent.com/d/1dCJSCpVWJiRF5VTvHP45iFYPJ-rUQsVU)  
+![boiler_open_doors](https://lh3.googleusercontent.com/d/1SqB-2HfxcCBZKQTi9FGtab4B1llw1YdY)  
 
 ## Open the flue flap fully by pulling the lever. If it's stuck, grab the vertical lever at the back of the boiler and pull both of them hard. 
 ![flue_flap_opened_front](https://lh3.googleusercontent.com/d/1mYJyudO4AOpkchfQEHf7MGvR5yFk6_jd)  
