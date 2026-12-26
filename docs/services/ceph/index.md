@@ -5,7 +5,7 @@ description: "Ceph distributed storage: block, file and object on your disks. Li
 
 # Distributed storage (Ceph)
 
-Block, file and object storage pooled from your disks. Running Ceph since 2016 (Jewel). Every major upgrade done by hand, no cephadm. Latest: [Reef to Squid](../../logbook/ceph-reef-to-squid/index.md).
+Block, file and object storage pooled from your disks. Running Ceph since 2016 (Jewel). Sevaral major upgrades, latest: [Reef to Squid](../../logbook/ceph-reef-to-squid/index.md).
 
 The trade: local NVMe gives lowest latency but is limited to one chassis. Ceph pools disks across nodes at the cost of higher latency. Commercial arrays bill per terabyte; Ceph bills in engineering time.
 

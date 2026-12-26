@@ -4,6 +4,7 @@ description: "Ceph field kit: monitoring, pools and commands from nine years of 
 ---
 # Ceph: the field kit
 Even if every individual VM consumes close to no I/O, it quickly adds up. You can only make things worse by not QoS-banding bandwidth and IOPS. And when some custom-built VM starts to swap, storage service time shoots through the roof.
+
 ![openstack_volumes_on_ceph](https://lh3.googleusercontent.com/d/1CTGab4x_fehFJs6jZwXIlyGj8m6WNw7R)
 
 Commands from the environment's Ceph years — jewel through quincy, ceph-deploy labs to production, replicated and erasure-coded. The dated disasters are in the Logbook: [the unrecoverable EC PG](../../../logbook/ceph-ec-data-loss/index.md), [Reef to Squid by hand](../../../logbook/ceph-reef-to-squid/index.md). Get CEPH backup — it is great when you have one, and this page is written by someone who once did not. Pool names follow the OpenStack conventions (`cinder-volumes` and friends); hostnames and addresses are placeholders.
@@ -65,21 +66,29 @@ A batch shape from the notes — every 7.0 T OSD stepped down:
       | while read l; do ceph osd crush reweight osd.$l 6.4; done
 
 ## Recovery speed
+Hardware will fail. Just be a humble observer until it recovers.
+
+    #monitor ongoing process
+    ceph -w 
+    ...
+    client:   297 GiB/s rd, 303 GiB/s wr, 1.40M op/s rd, 7.20M op/s wr
+    recovery: 38 GiB/s, 2.71k keys/s, 14.92k objects/s   
 
     # read current
     ceph --admin-daemon /var/run/ceph/ceph-mgr.<host>.asok config show \
-      | egrep '(osd_max_backfills|osd_recovery_max_active)'
+      | egrep '(osd_max_backfills|osd_recovery_max_active)'   
+
     # push it — for all OSDs, live
     ceph tell 'osd.*' injectargs '--osd-max-backfills 12'
     ceph tell 'osd.*' injectargs '--osd-recovery-max-active 4'
     ceph tell 'osd.*' config set osd_recovery_sleep_hdd 0      # the way to unthrottle
-    ceph tell 'osd.*' config set osd_recovery_sleep_hybrid 0
+    ceph tell 'osd.*' config set osd_recovery_sleep_hybrid 0   
+
     # during the recovery swap client/recovery priority
     ceph config set osd osd_recovery_op_priority 63
     ceph config set osd osd_client_op_priority 3
 
-Octopus and later can aim it at one pool:
-
+    #Octopus and later can aim it at one pool:
     ceph osd pool force-recovery cinder-data
 
 ## Slow requests

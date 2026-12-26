@@ -7,7 +7,7 @@ description: "OpenStack private cloud on your hardware. Live-upgraded in place s
 
 I build and upgrade OpenStack private clouds. Production since 2016, Mitaka onward. One environment, upgraded in place release by release, never rebuilt. The receipts are public: [the upgrade trail](../../logbook/openstack-trail/index.md), [Linux bridge to OVS](../../reports/network/lxb2ovs/index.md). 
 
-Migrating from AWS EC2 or VMware is technically possible.
+Migrating from AWS EC2 or VMware is technically possible, request a quote.
 
 ## Minimum Equipment List
 
