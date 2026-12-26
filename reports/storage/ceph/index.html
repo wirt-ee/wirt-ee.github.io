@@ -3206,20 +3206,22 @@ ceph osd crush reweight-all                   # with noout set; fixed 'objects d
 </code></pre>
 <h2 id="recovery-speed">Recovery speed</h2>
 <p>Hardware will fail. Just be a humble observer until it recovers.</p>
-<pre><code># ceph -w 
+<pre><code>#monitor ongoing process
+ceph -w 
 ...
 client:   297 GiB/s rd, 303 GiB/s wr, 1.40M op/s rd, 7.20M op/s wr
 recovery: 38 GiB/s, 2.71k keys/s, 14.92k objects/s
 
-
 # read current
 ceph --admin-daemon /var/run/ceph/ceph-mgr.&lt;host&gt;.asok config show \
   | egrep '(osd_max_backfills|osd_recovery_max_active)'
+
 # push it — for all OSDs, live
 ceph tell 'osd.*' injectargs '--osd-max-backfills 12'
 ceph tell 'osd.*' injectargs '--osd-recovery-max-active 4'
 ceph tell 'osd.*' config set osd_recovery_sleep_hdd 0      # the way to unthrottle
 ceph tell 'osd.*' config set osd_recovery_sleep_hybrid 0
+
 # during the recovery swap client/recovery priority
 ceph config set osd osd_recovery_op_priority 63
 ceph config set osd osd_client_op_priority 3
