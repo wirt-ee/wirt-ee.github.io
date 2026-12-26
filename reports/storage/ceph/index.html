@@ -3154,6 +3154,8 @@
 
 
 <h1 id="ceph-the-field-kit">Ceph: the field kit</h1>
+<p>Even if every individual VM consumes close to no I/O, it quickly adds up. You can only make things worse by not QoS-banding bandwidth and IOPS. And when some custom-built VM starts to swap, storage service time shoots through the roof.
+<img alt="openstack_volumes_on_ceph" src="https://lh3.googleusercontent.com/d/1CTGab4x_fehFJs6jZwXIlyGj8m6WNw7R" /></p>
 <p>Commands from the environment's Ceph years — jewel through quincy, ceph-deploy labs to production, replicated and erasure-coded. The dated disasters are in the Logbook: <a href="../../../logbook/ceph-ec-data-loss/">the unrecoverable EC PG</a>, <a href="../../../logbook/ceph-reef-to-squid/">Reef to Squid by hand</a>. Get CEPH backup — it is great when you have one, and this page is written by someone who once did not. Pool names follow the OpenStack conventions (<code>cinder-volumes</code> and friends); hostnames and addresses are placeholders.</p>
 <h2 id="monitoring-at-a-glance">Monitoring at a glance</h2>
 <pre><code>rbd perf image iotop  --pool cinder-volumes          # live, per volume
