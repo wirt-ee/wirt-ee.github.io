@@ -4,7 +4,6 @@ description: "OpenStack Cinder storage retype in production: the slow Python pat
 ---
 # Cinder
 
-
 ## Procedure and justification  
 
 Old storage needs to be decommissioned. It's the nature of IT operations.  

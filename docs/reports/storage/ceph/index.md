@@ -3,6 +3,8 @@ title: "Ceph field kit: commands from jewel to squid"
 description: "Ceph field kit: monitoring, pools and commands from nine years of production — replicated and erasure-coded."
 ---
 # Ceph: the field kit
+Even if every individual VM consumes close to no I/O, it quickly adds up. You can only make things worse by not QoS-banding bandwidth and IOPS. And when some custom-built VM starts to swap, storage service time shoots through the roof.
+![openstack_volumes_on_ceph](https://lh3.googleusercontent.com/d/1CTGab4x_fehFJs6jZwXIlyGj8m6WNw7R)
 
 Commands from the environment's Ceph years — jewel through quincy, ceph-deploy labs to production, replicated and erasure-coded. The dated disasters are in the Logbook: [the unrecoverable EC PG](../../../logbook/ceph-ec-data-loss/index.md), [Reef to Squid by hand](../../../logbook/ceph-reef-to-squid/index.md). Get CEPH backup — it is great when you have one, and this page is written by someone who once did not. Pool names follow the OpenStack conventions (`cinder-volumes` and friends); hostnames and addresses are placeholders.
 
