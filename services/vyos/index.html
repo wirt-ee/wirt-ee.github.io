@@ -2960,7 +2960,7 @@
 
 <h1 id="firewalls-vyos-ha">Firewalls (VyOS HA)</h1>
 <p>Two-node VyOS HA firewalls: stateful, redundant, conntrack-synced. In production since 2023. One pair, upgraded in place from 1.2.9 to the current release, never rebuilt: <a href="../../logbook/vyos-three-years/">the logbook</a>.</p>
-<p>VyOS configuration is text. Keep it in version control; deploying via Ansible reduces errors. The sharp edges are documented: <a href="../../reports/network/firewall/">conntrack and firewall</a>, <a href="../../reports/network/lxb2ovs/">Linux bridge to OVS</a>.</p>
+<p>VyOS configuration is text. Keep it in version control; deploying via Ansible reduces errors. You can feel the pain by going through some design choices: <a href="../../reports/network/always-on-analytics-on-vyos/">Always on analytics</a>, <a href="../../reports/network/conntrack-on-vyos/">conntrack</a>, <a href="../../reports/network/prerouting-on-vyos/">prerouting</a>, <a href="../../reports/network/lxb2ovs/">Linux bridge to OVS</a>.</p>
 <h2 id="minimum-equipment-list">Minimum Equipment List</h2>
 <ul>
 <li>Two nodes, seven interfaces, high single-core performance</li>
