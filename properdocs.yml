@@ -33,6 +33,7 @@ plugins:
 extra:
   generator: false
   linkedin: https://www.linkedin.com/in/hannes-tamme-5a1621102/
+  email: info@wirt.ee
 
 copyright: '| Questions, quotes: <a href="mailto:info@wirt.ee">info@wirt.ee</a> |'
 
