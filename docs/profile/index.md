@@ -18,7 +18,7 @@ description: "Hannes Tamme, PhD: the engineer behind Wirt OÜ. Aircraft maintena
 - **University infrastructure, 2016–.** System administrator at the University of Tartu Institute of Computer Science: infrastructure services (IaaS, SaaS, NaaS). OpenStack since 2016 (Mitaka). Ceph since 2016 (Jewel). The cluster's own monmap says 2016-09-21. Adopted mainly because commercial, supported solutions delivered lower IOPS than expected. VyOS HA firewalls since 2023, out of Equuleus-era necessity: the previous corporate firewall's support price was beyond imagination. All live-upgraded, never rebuilt. Integration is the keyword. The software stack that creates a functional deployment is massive.
 - **Doctorate and teaching, 2022–2025.** Estonian University of Life Sciences: doctorate defended 2023 (control and optimization methods for wood drying), junior research fellow 2022–2024, guest lecturer in wood industry automation 2024–2025.
 
-**Degrees:** PhD (2023, Estonian University of Life Sciences), MSc Computer Engineering (University of Tartu), aircraft maintenance (Estonian Aviation Academy), forestry technician (Luua Forestry School). Co-inventor of a registered invention in wood technology. Full public CV: [ETIS](https://www.etis.ee/CV/Hannes_Tamme/eng/), [ORCID](https://orcid.org/0000-0002-9300-7767).
+**Degrees:** PhD (2023, Estonian University of Life Sciences), MSc Computer Engineering (University of Tartu), aircraft maintenance (Estonian Aviation Academy), forestry technician (Luua Forestry School). Co-inventor of a registered invention in wood technology. Full public CV: [ETIS](https://www.etis.ee/CV/Hannes_Tamme/eng/), [ORCID](https://orcid.org/0000-0002-9300-7767), [LinkedIn](https://www.linkedin.com/in/hannes-tamme-5a1621102/).
 
 ## Company
 

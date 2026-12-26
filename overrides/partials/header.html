@@ -44,6 +44,12 @@
     {% if not config.theme.palette is mapping %}
       {% include "partials/javascripts/palette.html" %}
     {% endif %}
+    {% if config.extra.linkedin %}
+      <a href="{{ config.extra.linkedin }}" title="LinkedIn" aria-label="LinkedIn"
+         class="md-header__button md-icon" target="_blank" rel="noopener">
+        {% include ".icons/fontawesome/brands/linkedin.svg" %}
+      </a>
+    {% endif %}
     {% if config.extra.alternate %}
       {% include "partials/alternate.html" %}
     {% endif %}
@@ -69,3 +75,4 @@
     {% endif %}
   {% endif %}
 </header>
+

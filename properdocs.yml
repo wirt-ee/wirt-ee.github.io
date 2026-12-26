@@ -20,14 +20,6 @@ theme:
   palette:
     - scheme: default
       primary: blue grey
-      toggle:
-        icon: material/brightness-7
-        name: Switch to dark mode
-    - scheme: slate
-      primary: blue grey
-      toggle:
-        icon: material/brightness-4
-        name: Switch to light mode
 
 markdown_extensions:
   - admonition
@@ -40,6 +32,7 @@ plugins:
 
 extra:
   generator: false
+  linkedin: https://www.linkedin.com/in/hannes-tamme-5a1621102/
 
 copyright: '| Questions, quotes: <a href="mailto:info@wirt.ee">info@wirt.ee</a> |'
 
