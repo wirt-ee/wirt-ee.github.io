@@ -3225,9 +3225,9 @@ ceph tell 'osd.*' config set osd_recovery_sleep_hybrid 0
 # during the recovery swap client/recovery priority
 ceph config set osd osd_recovery_op_priority 63
 ceph config set osd osd_client_op_priority 3
-</code></pre>
-<p>Octopus and later can aim it at one pool:</p>
-<pre><code>ceph osd pool force-recovery cinder-data
+
+#Octopus and later can aim it at one pool:
+ceph osd pool force-recovery cinder-data
 </code></pre>
 <h2 id="slow-requests">Slow requests</h2>
 <pre><code>ceph osd blocked-by                                  # which OSD blocks which
