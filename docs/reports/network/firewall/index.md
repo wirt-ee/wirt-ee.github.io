@@ -16,7 +16,7 @@ Trusted comment: timestamp:1770924707   file:vyos-2026.02-generic-amd64.iso     
 add system image vyos-2026.11-generic-amd64.iso
 ```
 
-## Option B: Buils VyOS 1.5.x ISO using Docker
+## Option B: Build a VyOS 1.5.x ISO using Docker
 You can run the HA production cluster with this if you are brave (and experienced).  
 
 ```

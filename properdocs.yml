@@ -50,7 +50,8 @@ nav:
   - Evergreen:
       - reports/index.md
       - Network:
-          - VyOS firewall: reports/network/firewall/index.md
+          - reports/network/index.md
+          - VyOS firewall image: reports/network/firewall/index.md
           - VyOS LLM analytics: reports/network/always-on-analytics-on-vyos/index.md
           - VyOS prerouting: reports/network/prerouting-on-vyos/index.md
           - VyOS conntrack: reports/network/conntrack-on-vyos/index.md
