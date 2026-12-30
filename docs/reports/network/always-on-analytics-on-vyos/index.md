@@ -15,6 +15,7 @@ In the VyOS realm, blocking must occur in the prerouting chain to avoid blowing 
 
 ## Sources
 - [Sites down over the holidays because of a cyberattack](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+- [Tool source](https://github.com/AdrianKrebs/holiday-shutdowns)
 ---
 
 *This saved you a night? I do this for a living: [info@wirt.ee](mailto:info@wirt.ee).*
