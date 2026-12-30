@@ -13,6 +13,8 @@ The firewall logs are far too fast for an LLM to perform naive processing, but t
 Most attackers try many different things. By doing so, they are blocked by the firewall and noticed by the LLM. And even if the first break-in was successful, the hacked machine rarely goes silent. If it starts to show up in an unhealthy way, it will be cut off from the network like cancer.
 In the VyOS realm, blocking must occur in the prerouting chain to avoid blowing up conntrack, since if something is blocked, it usually tries faster.
 
+## Sources
+- [Sites down over the holidays because of a cyberattack](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
 ---
 
 *This saved you a night? I do this for a living: [info@wirt.ee](mailto:info@wirt.ee).*
